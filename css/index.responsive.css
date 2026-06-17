@@ -1,0 +1,182 @@
+@media (max-width: 1300px) {
+ 
+    nav.navbar .navbar-brand {
+        width: 25%;
+    }
+header #SC-carousel button.prev {
+    right: 80px;
+       /* left: 20px; */
+       left: auto;
+}
+header #SC-carousel>button {
+    position: absolute;
+     top:auto; 
+    background-color: transparent;
+    border-radius: 100%;
+    width: 31px;
+    height: 31px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--main-color);
+    color: var(--main-color);
+    transition-duration: .5s;
+    transform: translateY(-200%);
+    z-index: 4;
+}
+header #SC-carousel .sc-carousel-item.active .part1 .item
+
+ {
+    transform: translateY(5%);
+    opacity: 1;
+}
+header #SC-carousel .sc-carousel-item .part2 .item {
+    position: relative;
+    height: auto;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    /* overflow: hidden; */
+    z-index: 1000;
+}
+#SC-carousel .sc-carousel-inner .info
+
+ {
+    margin-top: 10px;
+    color: var(--main-color);
+    display: none;
+    font-size: 15px;
+}
+#SC-carousel .sc-carousel-inner i
+ {
+    font-size: 30px;
+    border-radius: 50%;
+   /*  position: relative; */
+    /* top: 10px; */
+    color: var(--main-color);
+}
+header #SC-carousel .sc-carousel-item .part2 img:nth-of-type(2) {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(0deg) scale(1);
+    width: 70%;
+    opacity: 0;
+    transition-duration: 1s;
+
+}
+header #SC-carousel .sc-carousel-item .part2 img:nth-of-type(1) {
+    position: relative;
+    width: 60%;
+    transform: translateY(-150px);
+    transition-duration: 1s;
+    transition-delay: .5s;
+    opacity: 0;
+}
+    nav.navbar .navbar-collapse{
+
+        padding-block: 15px;
+     
+       background: linear-gradient(to right, #eaeaea, #dbdbdb, #f2f2f2, #ada996);
+        margin: 10px 0;
+    }
+    nav.navbar .navbar-collapse.scrolled {
+  background: #EFEFEF;
+
+}
+ul.navbar-nav{
+        display: flex;
+    align-items: center;
+
+}
+nav ul.list-unstyled{
+    display: flex;
+    justify-content: center;
+}
+.popup[data-popup-name="shop"].active{
+    overflow-y: scroll;
+}
+.popup[data-popup-name="shop"] .box {
+    margin: 20px auto;
+    width: 80%;
+
+}
+.popup[data-popup-name="product"]  {
+ 
+ 
+        overflow-y: auto;
+    
+
+}
+.popup[data-popup-name="product"] .box
+
+ {
+    width: 75%;
+}
+.popup[data-popup-name="product"].show .box
+
+ {
+    opacity: 1;
+    transform: translateY(10%);
+}
+}
+@media (min-width: 371px) and (max-width: 1300px) {
+
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+    nav.navbar .navbar-brand {
+
+ 
+    
+        width: 15%;
+    }
+        nav.navbar .navbar-collapse {
+        padding-block: 15px;
+       background: none;
+        margin: 10px 0;
+}
+header #SC-carousel .sc-carousel-item .part2 .item
+
+ {
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+    header #SC-carousel .sc-carousel-item .part2 .item {
+        position: relative;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        /* justify-content: center; */
+        top: 10%;
+}
+header #SC-carousel .sc-carousel-item.active .part2 img:nth-of-type(2)
+
+ {
+    transform: translate(-60%, -60%) rotate(-30deg) scale(1);
+    opacity: 1;
+}
+}
+@media (min-width: 1181px) and (max-width: 1300px) {
+    nav.navbar .navbar-brand {
+
+ 
+    
+        width: 15%;
+    }
+    nav.navbar .navbar-collapse {
+        padding-block: 15px;
+       background: none;
+        margin: 10px 0;
+}
+}

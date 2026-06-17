@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" id="ShortcutIcon" href="./images/first-logo.png" >
+
+    <title>Nike</title>
+
+    <link rel="stylesheet" href="./css/all.min.css">
+     <link rel="stylesheet" href="./css/bootstrap.min.css">
+     <link rel="stylesheet" href="./css/fonts.css">
+ <link rel="stylesheet" href="./css/global.css">
+ <link rel="stylesheet" href="./css/keyframes.css">
+ <link rel="stylesheet" href="./css/index.css">
+     <link rel="stylesheet" href="./css/index.responsive.css">
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg  ">
+  <div class="container">
+    <a class="navbar-brand" href="#"><img src="./images/first-logo.png" id="logo" class="img-fluid"></a>
+    <button class="navbar-toggler mainColor" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon mainColor"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+        <li class="nav-item me-3">
+          <a class="nav-link active" aria-current="page" href="#Home">Home</a>
+        </li>
+        <li class="nav-item me-3">
+          <a class="nav-link" href="#Latest">Latest</a>
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link" href="#feature">Featured</a>
+        </li>
+
+      </ul>
+            <ul class="list-unstyled mb-0 d-flex">
+            <li><i class="fa-solid fa-heart me-3"></i></li>
+            <li><i class="fa-solid fa-cart-shopping me-3" onclick="openPopup('shop')"></i></li>
+            <li><i class="fa-solid fa-user " onclick="openPopup('login')"></i></li>
+        </ul>
+    </div>
+  </div>
+</nav>
+<header id="Home " class="vh-100">
+    <div id="SC-carousel" class="vh-100">
+        <div class="sc-carousel-inner  h-100">
+<div class="sc-carousel-item  h-100 " data-color-Name="first-color">
+    <div class="container h-100">
+    <div class="row h-100 vh-100">
+        <div class="col-lg-5 part1 ">
+            <div class="item ">
+            <h4 class="mainColor">Nike Red Shoes</h4>
+            <h2 class="h1 topic">Nike Metcon Shoes</h2>
+            <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Repellat Maiores Et Eos Eaque Veritatis Aut Laboriosam Earum Dolorem Iste Atque.</p>
+            <button class="btn mainButton" onclick=" toggleInfo(this)" >see more</button>
+            <h4 class="info">Visit our platforms to inform all updates</h4>
+          
+            <a href="https://www.instagram.com/nike/"><i class="fa-brands fa-instagram "></i></a>
+            <a href="https://www.facebook.com/nike/photos/"><i class="fa-brands fa-facebook"></i></a>
+            
+    
+
+        </div>
+    </div>
+        <div class="col-lg-7 part2 ">
+            <div class="item">
+            <img src="images/home-text-1-6b65fe86.png" alt="" class="img-fluid">
+<img src="images/home-shoe-1-8709721e.png" alt="" class="img-fluid">
+
+        </div>
+    </div>
+    </div>
+</div>
+</div>
+       
+<div class="sc-carousel-item h-100" data-color-Name="second-color">
+    <div class="container h-100">
+    <div class="row h-100 ">
+        
+        <div class="col-lg-5 part1"><div class="item"><h4 class="mainColor" >Nike Red Shoes</h4>
+            <h2 class="h1 topic">Nike Metcon Shoes</h2>
+            <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Repellat Maiores Et Eos Eaque Veritatis Aut Laboriosam Earum Dolorem Iste Atque.</p>
+         <button class="btn mainButton" onclick=" toggleInfo(this)">see more</button>
+          <h4 class="info">Visit our platforms to inform all updates</h4>
+          <a href="https://www.instagram.com/nike/"><i class="fa-brands fa-instagram "></i></a>
+            <a href="https://www.facebook.com/nike/photos/"><i class="fa-brands fa-facebook"></i></a>
+            
+        </div>
+    </div>
+        <div class="col-lg-7 part2"><div class="item">
+            <img src="images/home-text-2.png" alt="" class="img-fluid">
+<img src="images/home-shoe-2.png" alt="" class="img-fluid">
+
+        </div>
+    </div>
+    </div>
+</div>
+</div>
+<div class="sc-carousel-item h-100" data-color-Name="third-color">
+    <div class="container h-100">
+    <div class="row h-100 ">
+        
+        <div class="col-lg-5 part1"><div class="item"><h4 class="mainColor">Nike Red Shoes</h4>
+            <h2 class="h1 topic">Nike Metcon Shoes</h2>
+            <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Repellat Maiores Et Eos Eaque Veritatis Aut Laboriosam Earum Dolorem Iste Atque.</p>
+           
+           <button class="btn mainButton" onclick=" toggleInfo(this)">see more</button>
+            <h4 class="info">Visit our platforms to inform all updates</h4>
+            <a href="https://www.instagram.com/nike/"><i class="fa-brands fa-instagram me"></i></a>
+            <a href="https://www.facebook.com/nike/photos/"><i class="fa-brands fa-facebook"></i></a>
+         
+           
+        </div>
+    </div>
+        <div class="col-lg-7 part2"><div class="item">
+            <img src="images/home-text-3.png" alt="" class="img-fluid">
+<img src="images/home-shoe-3.png" alt="" class="img-fluid">
+
+        </div>
+    </div>
+    </div>
+</div>
+</div>
+        </div>
+        <button class="next"><i class="fa-solid fa-chevron-right"></i></button>
+        <button class="prev"><i class="fa-solid fa-chevron-left"></i></button>
+
+    </div>
+</header>
+<section id="Offer">
+       
+    <div class="row g-0">
+        <div class="col-lg-6 bg-dark part1 p-0 m-0">
+            <div class="item">
+<img src="./images/home-banner-1.png" alt="" class="img-fluid">
+            </div>
+            
+        </div>
+        <div class="col-lg-6 part2">
+            <div class="item">
+<img src="./images/home-banner-2.png" alt="" class="img-fluid">
+
+            </div>
+          
+        </div>
+    </div>
+</section>
+
+
+
+<section id="Latest" class="py-5">
+<div class="container">
+    <div class="title text-center mb-5 ">
+    <h2 class="text-center">LATEST PRODUCTS</h2>
+    <img src="./images/first-correct.png" >
+</div>
+<div class="content">
+
+</div>
+</section>
+<section id="feature" class="py-3">
+<div class="container">
+
+    <div class="title text-center mb-5 ">
+    <h2 class="text-center">FEATURE PRODUCTS</h2>
+    <img src="./images/first-correct.png" class="img-fluid" >
+    </div>
+    <div class="content">
+        <div class="row">
+         
+        </div>
+    </div>
+</div>
+
+</div>
+</section>
+<div class="popup" data-popup-name="login" onclick="closePopup()"><div class="box rounded-3 py-2 px-4 ">
+    <div class="head text-center mb-4">
+        <h4 class="mainColor">
+            Login 
+            <i class="fa-regular fa-circle-xmark mainColor" onclick="closePopup()"></i>
+        </h4>
+    </div>
+    <div class="body">
+        <form action="">
+            <div class="input-group mb-3">
+                <input type="text" class="form-control" placeholder="UserName *" id="UserName" required>
+                
+            </div>
+            <div class="input-group mb-3">
+                <input type="text" class="form-control" placeholder="Password *" id="Password" required>
+                
+            </div>
+            <button class="btn mainButton w-100 mb-3">Login</button>
+        </form>
+    </div>
+</div>
+</div>
+
+<div class="popup" data-popup-name="product" onclick="closePopup()">
+    <div class="box rounded-3 py-2 px-4">
+<!-- <div class="row product">
+    <div class="col-lg-6">
+        <div class="item">
+            <div class="selectedImg">
+<img src="./images/products/1-1.png" alt="" class="img-fluid">
+        </div>
+        <div class="imgList">
+            <ul class="list-unstyled d-flex w-60">
+                <li class="active"><img src="images/products/1-1.png" alt="" class="img-fluid"></li>
+                <li><img src="images/products/1-2.png" alt="" class="img-fluid"></li>
+                <li><img src="images/products/1-3.png" alt="" class="img-fluid"></li>
+                <li><img src="images/products/1-4.png" alt="" class="img-fluid"></li>
+            </ul>
+        </div>
+    </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="item"> <h3>peak DH3 Mens </h3>
+            <hr>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consectetur, aspernatur. Eveniet, fugiat recusandae voluptatum odio placeat aperiam impedit architecto quod modi, possimus qui doloremque, vel aut! Eius totam sed numquam.
+
+            </p>
+            callfunctionSize
+            callfunctionColor
+            <button class="btn mainButton">
+                Add to card
+            </button>
+        </div>
+    </div>
+</div> -->
+
+
+    </div>
+</div>
+
+<div class="popup" data-popup-name="shop" onclick="closePopup()">
+    <div class="box rounded-3 py-2 px-4 ">
+    <div class="head text-center mb-4">
+        <h4 class="mainColor">
+           shop                                                                                                                                                            
+            <i class="fa-regular fa-circle-xmark mainColor" onclick="closePopup()"></i>
+        </h4>
+    </div>
+<div class="body">
+ <div class="row">
+ 
+ </div>
+ <button class="btn btn-success mt-3 w-100 d-block">Buy Now</button>
+    </div>            
+</div>
+</div>
+</div>
+</div>
+<div class="" id="LoadingPage">
+<img src="./images/nike.gif "alt="">
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="text-center ">© 2026 SemiCode, Ltd. | All Rights Reserved Developed:JANA TAMER .</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <script src="./js/bootstrap.min.js"></script>
+      <script src="./js/shoes.js"></script>
+      
+      <script src="./js/functions.js"></script>
+      <script src="./js/index.js"></script>
+
+</body>
+</html>
